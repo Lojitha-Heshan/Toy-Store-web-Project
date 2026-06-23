@@ -1,6 +1,6 @@
-# 🧸 ToyLand - Full-Stack E-Commerce Web Application
+# 🧸 ToyLand - Web Application
 
-> **Academic Milestone:** This system marks my first major full-stack web development endeavor, successfully completed during **Year 1, Semester 2** at the **Sri Lanka Institute of Information Technology (SLIIT)**.
+> **Academic Milestone:** This system marks my first major full-stack web development endeavor, successfully completed during **Year 1, Semester 2** at the **Sri Lanka Institute of Information Technology **.
 
 ToyLand is a fully functional web-based e-commerce platform. Moving beyond traditional console applications, this project integrates a custom **HTML/CSS/JS frontend** with a robust **Java Spring Boot backend**. Uniquely, it utilizes **custom File I/O (Text files)** for data persistence, demonstrating a strong grasp of foundational data handling concepts integrated with enterprise-level frameworks.
 
